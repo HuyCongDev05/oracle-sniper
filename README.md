@@ -68,6 +68,7 @@ Công cụ tự động thử tạo máy ảo **Oracle Cloud Always Free** theo 
 ### Tùy chọn
 | Biến | Mặc định | Mô tả |
 |---|---|---|
+| `OCI_PASSPHRASE` | *(trống)* | Passphrase giải mã OCI private key (chỉ cần điền nếu file `.pem` có đặt mật khẩu) |
 | `AVAILABILITY_DOMAIN` | `AUTO` | `AUTO` để tự lấy tất cả AD, hoặc liệt kê thủ công cách nhau bằng dấu `,` |
 | `DISPLAY_NAME` | `free-vps-singapore` | Tên VPS (dùng để kiểm tra tránh tạo trùng nếu máy đã tồn tại) |
 | `SHAPE` | `VM.Standard.A1.Flex` | Loại instance |

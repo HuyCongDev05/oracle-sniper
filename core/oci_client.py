@@ -38,6 +38,10 @@ def load_oci_config() -> dict:
         "key_file": _write_temp_key(_private_key_pem()),
     }
 
+    pass_phrase = os.getenv("OCI_PASSPHRASE", "")
+    if pass_phrase:
+        oci_cfg["pass_phrase"] = pass_phrase
+
     missing = [k for k in ("user", "fingerprint", "tenancy", "region") if not oci_cfg[k]]
     if missing:
         raise ValueError("Thiếu biến môi trường OCI: " + ", ".join(missing))
