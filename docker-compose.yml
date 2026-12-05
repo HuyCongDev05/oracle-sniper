@@ -1,0 +1,9 @@
+services:
+  bot:
+    build: .
+    image: oracle-sniper
+    container_name: oracle-sniper
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "8080:8080"

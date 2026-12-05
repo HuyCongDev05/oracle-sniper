@@ -1,0 +1,48 @@
+services:
+  - type: web
+    name: oracle-sniper
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: AVAILABILITY_DOMAIN
+        value: AUTO
+      - key: DISPLAY_NAME
+        value: free-vps-singapore
+      - key: SHAPE
+        value: VM.Standard.A1.Flex
+      - key: OCPUS
+        value: "2"
+      - key: MEMORY_IN_GBS
+        value: "12"
+      - key: BOOT_VOLUME_SIZE_IN_GBS
+        value: "50"
+      - key: RETRY_INTERVAL_SECONDS
+        value: "90"
+      - key: RETRY_JITTER_SECONDS
+        value: "15"
+      - key: OCI_REGION
+        sync: false
+      - key: OCI_USER
+        sync: false
+      - key: OCI_FINGERPRINT
+        sync: false
+      - key: OCI_TENANCY
+        sync: false
+      - key: OCI_KEY_B64
+        sync: false
+      - key: COMPARTMENT_ID
+        sync: false
+      - key: SUBNET_ID
+        sync: false
+      - key: IMAGE_ID
+        sync: false
+      - key: SSH_PUBLIC_KEY
+        sync: false
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_CHAT_ID
+        sync: false
